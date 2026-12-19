@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: ifelse
+# key: ifelse
+# --
+$0if $1:
+    pass
+else:
+    pass
